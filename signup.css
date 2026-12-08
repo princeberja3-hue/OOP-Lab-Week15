@@ -1,0 +1,166 @@
+/* GENERAL STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* RED GRADIENT + CAR BACKGROUND */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(135deg, rgba(120, 0, 0, 0.82), rgba(193, 18, 31, 0.72), rgba(45, 0, 5, 0.88)),
+        url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80");
+    /* Replace the URL above with "images/car-bg.jpg" to use your local car image */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* LOGIN & SIGNUP CARD */
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px 32px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+}
+
+/* HEADINGS & SUBTITLES */
+.login-box h1 {
+    color: #9b0000;
+    font-size: 28px;
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 13px;
+    margin: 6px 0 28px;
+}
+
+.login-box h2 {
+    color: #1f1f1f;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.desc {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* INPUT FIELDS */
+.input-group {
+    position: relative;
+    margin-top: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1.5px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.25s;
+}
+
+input:focus {
+    border-color: #c1121f;
+}
+
+/* SHOW / HIDE PASSWORD BUTTON */
+.toggle-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #777;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.toggle-btn:hover {
+    color: #c1121f;
+}
+
+/* FORGOT PASSWORD */
+.forgot {
+    text-align: right;
+    margin: 12px 0 20px;
+    font-size: 13px;
+}
+
+a {
+    color: #c1121f;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+    width: 100%;
+    padding: 13px;
+    background: #c1121f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.25s, transform 0.15s;
+}
+
+.signup-btn {
+    margin-top: 20px;
+}
+
+.submit-btn:hover {
+    background: #8a0000;
+}
+
+.submit-btn:active {
+    transform: scale(0.98);
+}
+
+/* FEEDBACK MESSAGES */
+.message {
+    margin-top: 14px;
+    font-size: 13px;
+    min-height: 18px;
+}
+
+.error {
+    color: #c1121f;
+}
+
+.success {
+    color: #198754;
+}
+
+/* BOTTOM LINK */
+.bottom-text {
+    margin-top: 22px;
+    color: #555;
+    font-size: 14px;
+}
+
+.bottom-text a {
+    font-weight: bold;
+}

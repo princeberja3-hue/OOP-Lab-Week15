@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental | Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo .png" type="logo/png">
+</head>
+<body>
+
+    <div class="login-box" id="authCard">
+        <div class="success-overlay" id="successOverlay">
+            <div class="checkmark-circle">
+                <span class="checkmark">✓</span>
+            </div>
+            <h3>Account Created!</h3>
+            <p id="welcomeText">Redirecting to Log In...</p>
+        </div>
+
+        <h1>CAR RENTAL</h1>
+        <p class="subtitle">Start Your Journey With Us!</p>
+
+        <h2>Create Account</h2>
+        <p class="desc">Register to get started</p>
+
+        <form id="signupForm">
+            <div class="input-group">
+                <input type="text" id="fullName" placeholder="Full Name" required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email Address" required>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username" required>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Create Password" required>
+                <button type="button" class="toggle-btn" id="togglePassword">Show</button>
+            </div>
+
+            <button type="submit" class="submit-btn signup-btn" id="submitBtn">Sign Up</button>
+            <p class="message" id="messageBox"></p>
+        </form>
+
+        <p class="bottom-text">
+            Already have an account? <a href="login.html">Log In</a>
+        </p>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

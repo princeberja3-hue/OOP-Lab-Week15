@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental | Home</title>
+    <link rel="stylesheet" href="home.css">
+     <link rel="shortcut icon" href="logo .png" type="logo/png">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">CAR<span>RENTAL</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#cars">Our Cars</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <span class="user-badge" id="userGreeting">Hi, Driver</span>
+                <button type="button" class="logout-btn" id="logoutBtn">Log Out</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag">PREMIUM FLEET • INSTANT BOOKING</span>
+            <h1>Drive Your Next Adventure</h1>
+            <p>
+                Reliable sedans, sleek rides, and spacious SUVs ready whenever you are—with transparent daily rates and smooth pickup.
+            </p>
+            <div class="hero-buttons">
+                <a href="#cars" class="hero-btn">Browse Fleet</a>
+                <a href="#about" class="secondary-btn">Why Choose Us</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="about" id="about">
+        <div class="section-inner">
+            <span class="section-badge">WHO WE ARE</span>
+            <h2>About <span>Us</span></h2>
+            <p>
+                Welcome to Car Rental! We provide clean, well-maintained vehicles for daily commutes, road trips, and family travel—making every drive simple and stress-free.
+            </p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>50+</h3>
+                    <p>Ready-to-Drive Cars</p>
+                </div>
+                <div class="stat-card">
+                    <h3>24/7</h3>
+                    <p>Roadside Support</p>
+                </div>
+                <div class="stat-card">
+                    <h3>4.9★</h3>
+                    <p>Driver Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cars" id="cars">
+        <div class="section-inner">
+            <span class="section-badge">OUR FLEET</span>
+            <h2>Our <span>Available Cars</span></h2>
+            <p class="description">Filter by vehicle type and reserve in seconds.</p>
+
+           
+            <div class="filter-bar">
+                <button type="button" class="filter-btn active" data-filter="all">All Cars</button>
+                <button type="button" class="filter-btn" data-filter="sedan">Sedans</button>
+                <button type="button" class="filter-btn" data-filter="suv">SUVs</button>
+                <button type="button" class="filter-btn" data-filter="electric">Electric</button>
+                <button type="button" class="filter-btn" data-filter="pickup">Pick Up</button>
+            </div>
+
+            <div class="car-container">
+                
+                <div class="car-card" data-category="sedan" data-car="Toyota Vios" data-price="1800" data-seats="5 Seats • Automatic • AC">
+                    <div class="img-wrap">
+                        <img src="toyota.jpg" alt="Toyota Vios">
+                        <span class="car-tag">SEDAN</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-top">
+                            <h3>Toyota Vios</h3>
+                            <span class="price">₱1,800<span>/day</span></span>
+                        </div>
+                        <p>Smooth, compact, and fuel-efficient for city driving.</p>
+                        <button type="button" class="rent-btn">Rent Now</button>
+                    </div>
+                </div>
+
+                
+                <div class="car-card" data-category="sedan" data-car="Honda Civic" data-price="2400" data-seats="5 Seats • Turbo Auto • Sport Mode">
+                    <div class="img-wrap">
+                        <img src="honda.jpg" alt="Honda Civic">
+                        <span class="car-tag">SEDAN</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-top">
+                            <h3>Honda Civic</h3>
+                            <span class="price">₱2,400<span>/day</span></span>
+                        </div>
+                        <p>Sporty handling, modern cabin, and comfortable highway ride.</p>
+                        <button type="button" class="rent-btn">Rent Now</button>
+                    </div>
+                </div>
+
+               
+                <div class="car-card" data-category="suv" data-car="Family SUV" data-price="3200" data-seats="7 Seats • Automatic • Spacious Trunk">
+                    <div class="img-wrap">
+                        <img src="suv.jpg" alt="Family SUV">
+                        <span class="car-tag">SUV</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-top">
+                            <h3>Family SUV</h3>
+                            <span class="price">₱3,200<span>/day</span></span>
+                        </div>
+                        <p>Extra space and power for group outings and luggage.</p>
+                        <button type="button" class="rent-btn">Rent Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="electric" data-car="Tesla Model 3" data-price="4500" data-seats="5 Seats • Electric • Autopilot">
+                    <div class="img-wrap">
+                        <img src="tesla.jpg" alt="Tesla Model 3">
+                        <span class="car-tag">ELECTRIC</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-top">
+                            <h3>Tesla Model 3</h3>
+                            <span class="price">₱4,500<span>/day</span></span>
+                        </div>
+                        <p>Zero-emission luxury sedan with instant torque and touchscreen tech.</p>
+                        <button type="button" class="rent-btn">Rent Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="suv" data-car="Suzuki Jimny" data-price="2800" data-seats="4 Seats • 4x4 Automatic • Off-Road">
+                    <div class="img-wrap">
+                        <img src="suzuki.jpg" alt="Suzuki Jimny">
+                        <span class="car-tag">SUV</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-top">
+                            <h3>Suzuki Jimny</h3>
+                            <span class="price">₱2,800<span>/day</span></span>
+                        </div>
+                        <p>Compact, rugged 4x4 built for both tight city streets and trails.</p>
+                        <button type="button" class="rent-btn">Rent Now</button>
+                    </div>
+                </div>
+                <div class="car-card" data-category="pickup" data-car="Ford Ranger" data-price="3800" data-seats="5 Seats • 4x4 Automatic • Heavy Duty">
+                    <div class="img-wrap">
+                        <img src="ford.jpg" alt="Ford Ranger">
+                        <span class="car-tag">PICKUP</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-top">
+                            <h3>Ford Ranger</h3>
+                            <span class="price">₱3,800<span>/day</span></span>
+                        </div>
+                        <p>Powerful 4x4 pickup built for heavy cargo, rough roads, and long trips.</p>
+                        <button type="button" class="rent-btn">Rent Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="booking-section" id="booking">
+        <div class="section-inner">
+            <div class="booking-header">
+                <span class="section-badge">INSTANT RESERVATION</span>
+                <h2>Book Your <span>Rental Car</span></h2>
+                <p>Choose your vehicle, set your schedule, and get an instant price breakdown.</p>
+            </div>
+
+            <div class="booking-grid">
+                <!-- LEFT COLUMN: Booking Form -->
+                <form class="booking-card-form" id="mainBookingForm">
+                    <div class="form-section-title">1. Vehicle & Schedule</div>
+
+                    <div class="input-group">
+                        <label for="bookCarSelect">Select Vehicle</label>
+                        <select id="bookCarSelect" required>
+                            <option value="Toyota Vios" data-price="1800" data-img="toyota.jpg" data-specs="5 Seats • Automatic • AC">Toyota Vios — ₱1,800/day</option>
+                            <option value="Honda Civic" data-price="2400" data-img="honda.jpg" data-specs="5 Seats • Turbo Auto • Sport Mode">Honda Civic — ₱2,400/day</option>
+                            <option value="Family SUV" data-price="3200" data-img="suv.jpg" data-specs="7 Seats • Automatic • Spacious Trunk">Family SUV — ₱3,200/day</option>
+                            <option value="Tesla Model 3" data-price="4500" data-img="tesla.jpg" data-specs="5 Seats • Electric • Autopilot">Tesla Model 3 — ₱4,500/day</option>
+                            <option value="Suzuki Jimny" data-price="2800" data-img="suzuki.jpg" data-specs="4 Seats • 4x4 Automatic • Off-Road">Suzuki Jimny — ₱2,800/day</option>
+                            <option value="Ford Ranger" data-price="3800" data-img="ford.jpg" data-specs="5 Seats • 4x4 Automatic • Heavy Duty">Ford Ranger — ₱3,800/day</option>
+                        </select>
+                    </div>
+
+                    <div class="two-col">
+                        <div class="input-group">
+                            <label for="bookPickupDate">Pickup Date</label>
+                            <input type="date" id="bookPickupDate" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="bookReturnDate">Return Date</label>
+                            <input type="date" id="bookReturnDate" required>
+                        </div>
+                    </div>
+
+                    <div class="two-col">
+                        <div class="input-group">
+                            <label for="bookPickupTime">Pickup Time</label>
+                            <input type="time" id="bookPickupTime" value="09:00" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="bookLocation">Pickup Location</label>
+                            <select id="bookLocation">
+                                <option value="Main Branch - City Center">Main Branch - City Center</option>
+                                <option value="Airport Terminal Pickup">Airport Terminal Pickup</option>
+                                <option value="Hotel / Doorstep Delivery">Hotel / Doorstep Delivery</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-section-title" style="margin-top: 10px;">2. Driver Details</div>
+
+                    <div class="two-col">
+                        <div class="input-group">
+                            <label for="driverName">Full Name</label>
+                            <input type="text" id="driverName" placeholder="e.g. Juan Dela Cruz" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="driverPhone">Mobile Number</label>
+                            <input type="tel" id="driverPhone" placeholder="e.g. 0912-345-6789" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="driverLicense">Driver's License No. (Optional)</label>
+                        <input type="text" id="driverLicense" placeholder="N01-23-456789">
+                    </div>
+
+                    <button type="submit" class="submit-booking-btn">Confirm Car Reservation</button>
+                    <p class="booking-msg" id="bookingMsg"></p>
+                </form>
+
+                <!-- RIGHT COLUMN: Summary Sidebar -->
+                <div class="booking-sidebar">
+                    <div class="summary-card">
+                        <div class="summary-preview">
+                            <img id="previewImg" src="toyota.jpg" alt="Selected Car">
+                            <span class="preview-badge">SELECTED RIDE</span>
+                        </div>
+
+                        <div class="summary-body">
+                            <h3 id="previewName">Toyota Vios</h3>
+                            <p class="preview-specs" id="previewSpecs">5 Seats • Automatic • AC</p>
+
+                            <div class="receipt-rows">
+                                <div class="receipt-row">
+                                    <span>Daily Rate</span>
+                                    <strong id="receiptRate">₱1,800</strong>
+                                </div>
+                                <div class="receipt-row">
+                                    <span>Rental Duration</span>
+                                    <strong id="receiptDays">1 Day</strong>
+                                </div>
+                                <div class="receipt-row">
+                                    <span>Insurance & Roadside</span>
+                                    <strong class="free-tag">INCLUDED</strong>
+                                </div>
+                            </div>
+
+                            <div class="receipt-total">
+                                <span>Total Amount</span>
+                                <strong id="receiptTotal">₱1,800</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="my-bookings-box" id="myBookingsBox" style="display: none;">
+                        <h4>Your Confirmed Reservations</h4>
+                        <div id="bookingsList"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="section-inner contact-layout">
+            <div class="contact-info">
+                <span class="section-badge">GET IN TOUCH</span>
+                <h2>Contact <span>Us</span></h2>
+                <p class="contact-lead">Have questions about availability, pickup, or rental requirements? Send us a quick message.</p>
+                <p><strong>Email:</strong> carrental@example.com</p>
+                <p><strong>Phone:</strong> 0912-345-6789</p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <input type="text" id="contactName" placeholder="Your Name" required>
+                <input type="email" id="contactEmail" placeholder="Your Email" required>
+                <textarea id="contactMessage" rows="3" placeholder="How can we help you?" required></textarea>
+                <button type="submit" class="contact-btn">Send Message</button>
+                <p class="contact-status" id="contactStatus"></p>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <p>© 2026 Car Rental System. All Rights Reserved.</p>
+    </footer>
+    <script src="home.js"></script>
+</body>
+</html>
